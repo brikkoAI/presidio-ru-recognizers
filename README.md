@@ -1,8 +1,7 @@
 # presidio-ru-recognizers
 
-[![PyPI](https://img.shields.io/pypi/v/presidio-ru-recognizers.svg)](https://pypi.org/project/presidio-ru-recognizers/)
-[![Python](https://img.shields.io/pypi/pyversions/presidio-ru-recognizers.svg)](https://pypi.org/project/presidio-ru-recognizers/)
-[![License](https://img.shields.io/pypi/l/presidio-ru-recognizers.svg)](LICENSE)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![CI](https://github.com/brikkoAI/presidio-ru-recognizers/actions/workflows/ci.yml/badge.svg)](https://github.com/brikkoAI/presidio-ru-recognizers/actions/workflows/ci.yml)
 
 > Russian PII recognizers for [Microsoft Presidio](https://github.com/microsoft/presidio).
@@ -46,12 +45,14 @@ arrive validated.
 
 ## Installation
 
+Пакет пока не на PyPI — установка напрямую из GitHub:
+
 ```bash
-pip install presidio-ru-recognizers
+pip install git+https://github.com/brikkoAI/presidio-ru-recognizers.git
 ```
 
 Requires `presidio-analyzer >= 2.2`. Pure stdlib for the checksums — no
-extra runtime dependencies.
+extra runtime dependencies. PyPI-релиз планируется после стабилизации API.
 
 ---
 
