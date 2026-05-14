@@ -2,7 +2,11 @@
 
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Tests](https://img.shields.io/badge/tests-61%20passing-brightgreen.svg)](#development)
+[![GitHub stars](https://img.shields.io/github/stars/brikkoAI/presidio-ru-recognizers?style=social)](https://github.com/brikkoAI/presidio-ru-recognizers/stargazers)
 [![CI](https://github.com/brikkoAI/presidio-ru-recognizers/actions/workflows/ci.yml/badge.svg)](https://github.com/brikkoAI/presidio-ru-recognizers/actions/workflows/ci.yml)
+
+> **Часть [Brikko Privacy Ecosystem](https://brikko.ru)** — open-source инфраструктура маскинга персональных данных перед AI для русского рынка.
 
 > Russian PII recognizers for [Microsoft Presidio](https://github.com/microsoft/presidio).
 > Распознаватели российских персональных данных для Microsoft Presidio.
@@ -237,3 +241,16 @@ The checksum algorithms themselves are public mathematical procedures
 defined by Russian federal regulators (ФНС, ПФР, ЦБ РФ) — not subject to
 copyright. The Python implementations here are released under MIT for
 maximum compatibility with the upstream Microsoft Presidio license.
+
+---
+
+## 🔗 Связанные продукты Brikko
+
+| Артефакт | Установка | Аудитория |
+|---|---|---|
+| [brikko-studio](https://github.com/brikkoAI/brikko-studio) | `curl install.brikko.ru/studio.sh \| bash` | Desktop AI agent с MCP |
+| [brikko-shield](https://github.com/brikkoAI/brikko-shield) | Chrome Web Store (скоро) | Маскинг в ChatGPT/Claude.ai |
+| [brikko-cli](https://github.com/brikkoAI/brikko-cli) | `npm install -g brikko-cli` | CLI для Studio |
+| [brikko-pii-skill](https://github.com/brikkoAI/brikko-pii-skill) | `git clone` | Skill для Claude Code/Cursor |
+| [n8n-nodes-brikko](https://github.com/brikkoAI/n8n-nodes-brikko) | `npm install n8n-nodes-brikko` | Маскинг в n8n workflows |
+| **presidio-ru-recognizers** ★ (вы здесь) | `pip install git+https://github.com/brikkoAI/presidio-ru-recognizers.git` | Python recognizers для Presidio |
